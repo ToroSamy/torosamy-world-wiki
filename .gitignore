@@ -1,0 +1,9 @@
+docs/.vitepress/dist/
+
+docs/.vitepress/cache/
+
+*.mp4
+
+*.zip
+
+node_modules/
